@@ -18,6 +18,7 @@
 - Not engaging in penetration and sticking with just foreplay or side sex is totally fine, we can set any boundaries.
 - If you don't get voted in or if you are above capacity, don't worry - you'll get priority for the next event.
 - No photos, no recording
+- STI test is a must
 
 This specific event will be centered around a sexual task game I developed myself. Check it out here please (on Windows or there is showcase video):
 https://drive.google.com/drive/folders/1Oy3gEGtzZjLQt-HJiKhuN-T91zGm76Vp?usp=sharing
@@ -31,6 +32,9 @@ I want to have the first event centered around the game because it is most enjoy
 The place is going to have 2 bathrooms and at least 2 rooms, 1 room is going to be dedicated to be strictly without any sexual activities so it can be used as an escape.
 
 We will dedicate at least 6 hours of time, probably more.
+
+Everyone is required to have an HIV test done within 2 weeks of the event. If it's between 2 and 4 weeks old, I’d still accept it, but you’ll definitely get a little side-eye from me.
+There are clinics which do HIV tests for free. More info at the end of the page.
 
 Everyone must be supportive towards everyone else and don’t create conflicts. The goal is to have a safe environment to express ourself. If you feel someone is excluded, include them or at least ask. If someone is feeling down, ask whats wrong. And so on.
 
@@ -65,3 +69,23 @@ Anal sex:
 Anal sex always only if you douche.
 Because this is our first orgy, we don’t want to be too courageous so we won’t get into anal much. Let’s not get into fast douching so we don’t get accidents. If you want to receive anal sex, you have to do full douching earlier in the day before we meet. That has very low risk of accidents and is the cleanest one and therefore the only one I can accept for a group full of shy and not confident people.
 https://www.gaysandgadgets.com/2021/02/22/cleaning-out-by-blindjaw/
+
+
+
+
+**HIV testing clinics:**
+
+Praha:
+no clue yet
+
+Brno:
+https://www.hiv-testovani.cz/checkpoint-brno
+
+You need to fill an online form at home and save a code from the form. Then you come to the clinic in they opening hours and sit in front of the doctor's room. They call the patients in in order they came. There were 3 people in front of me so I waited 25min.
+When they call you in, you give them the form code, they open it, ask you some followup questions and take one vial of blood. Its anonymous and free, no id card or insurance card needed (which is good thing because I forgot my wallet 😁 ). After they take the blood, they will give you a condom as a present and you're off. The test contains tests for HIV, žloutenka and hepatitida. The doctor was very pleasant. The result are sent to a phone number entered in the form within 3 days.
+The form: https://www.hiv-pomoc.cz/dotaznik?a=n
+The code:
+![image](https://github.com/user-attachments/assets/ca6a3058-1b8c-4a69-9cd7-36096cade55a)
+Path to the clinic:
+![image](https://github.com/user-attachments/assets/91253147-4664-4392-bebd-fda7af18ba0c)
+
