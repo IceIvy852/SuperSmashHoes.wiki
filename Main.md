@@ -38,7 +38,7 @@ Take spare clothes (at least one set is likely to get dirty), towels (we will ne
 
 **Dress code**
 - Have an underwear.
-- Big boobs owners - have a bra, or binder please.
+- Big boobs owners - have a bra, or binder please (because of the game).
 - You can change once you arrive.
 - Jeans are not recommended unless you are going for a hot outfit.
 - Makeup is not recommended, we want to trust each other and that includes being true to ourself. Plus the game might have tasks which would put liquid on you and also makeup does not taste nice if someone give's you a kiss at a place where you have it. If you use it, just a little.
