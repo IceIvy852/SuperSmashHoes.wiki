@@ -32,7 +32,7 @@ The place is going to have 2 bathrooms and at least 2 rooms, 1 room is going to 
 
 We will dedicate at least 6 hours of time, probably more.
 
-Everyone is required to be supportive towards everyone else and don’t create conflicts. The goal is to have a safe environment to express ourself.
+Everyone must be supportive towards everyone else and don’t create conflicts. The goal is to have a safe environment to express ourself. If you feel someone is excluded, include them or at least ask. If someone is feeling down, ask whats wrong. And so on.
 
 Take spare clothes (at least one set is likely to get dirty), towels (we will need a lot) and any kind of toys or sexual equipment including lube. If you want to engage in genital penetration, bring condoms which suit you.
 
