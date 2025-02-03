@@ -77,7 +77,7 @@ https://www.gaysandgadgets.com/2021/02/22/cleaning-out-by-blindjaw/
 **HIV testing clinics:**
 
 Praha:
-no clue yet
+https://www.hiv-testovani.cz/checkpoint-dum-svetla-praha
 
 Brno:
 https://www.hiv-testovani.cz/checkpoint-brno
