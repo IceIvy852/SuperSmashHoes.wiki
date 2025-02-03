@@ -50,7 +50,7 @@ Take spare clothes (at least one set is likely to get dirty), towels (we will ne
 
 Two options:
 1.	Anything casual. What you would wear at home. The goal is to make it look very informal and comfortable. Eg. just trousers with a single colored T-shirt, simple skirt and a blouse, …. 
-2.	Something hot but not lingerie. I will be wearing this most likely for example.
+2.	Something hot but not kinkwear. I will be wearing this most likely for example.
 
 <img src="https://github.com/user-attachments/assets/4ea07fe3-50fe-4fbe-9632-27a04f8a4493" width="150">
  
