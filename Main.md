@@ -53,12 +53,12 @@ If you want to invite someone, it has to be someone who you really trust and vou
 No drugs, we don’t want to get into chemsex. An exception is a couple of glasses of a drink or a beer. Arrive sober.
 
 **Follow basic rules of hygiene:**
-•	take a shower beforehand
-•	clean your teeth thoroughly and use mouthwash, you will kiss number of people
-•	clip your nails if you expect to stick your fingers to “places” :D
-•	don’t forget to shave if you do that. At least armpits unless that's really your thing.
-•	use little antiperspirant. Just antiperspirant and just a little, not perfume or deodorant. We just don’t want to be covered in sweat but also not to have a strong perfume smell in the room.
-•	if you have problem with genitalia smell after using toilet, spend more time in bathroom to clean
+- take a shower beforehand
+- clean your teeth thoroughly and use mouthwash, you will kiss number of people
+- clip your nails if you expect to stick your fingers to “places” :D
+- don’t forget to shave if you do that. At least armpits unless that's really your thing.
+- use little antiperspirant. Just antiperspirant and just a little, not perfume or deodorant. We just don’t want to be covered in sweat but also not to have a strong perfume smell in the room.
+- if you have problem with genitalia smell after using toilet, spend more time in bathroom to clean
 
 Anal sex:
 Anal sex always only if you douche.
