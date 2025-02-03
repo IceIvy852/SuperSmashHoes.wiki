@@ -36,12 +36,13 @@ Everyone is required to be supportive towards everyone else and don’t create c
 
 Take spare clothes (at least one set is likely to get dirty), towels (we will need a lot) and any kind of toys or sexual equipment including lube. If you want to engage in genital penetration, bring condoms which suit you.
 
-Dress code:
-•	Have an underwear.
-•	Big boobs owners - have a bra, or binder please.
-•	You can change once you arrive.
-•	Jeans are not recommended unless you are going for a hot outfit.
-2 options:
+**Dress code**
+- Have an underwear.
+- Big boobs owners - have a bra, or binder please.
+- You can change once you arrive.
+- Jeans are not recommended unless you are going for a hot outfit.
+
+Two options:
 1.	Anything casual. What you would wear at home. The goal is to make it look very informal and comfortable. Eg. just trousers with a single colored T-shirt, simple skirt and a blouse, …. 
 2.	Something hot but not lingerie. I will be wearing this most likely for example.
 
@@ -51,9 +52,7 @@ If you want to invite someone, it has to be someone who you really trust and vou
 
 No drugs, we don’t want to get into chemsex. An exception is a couple of glasses of a drink or a beer. Arrive sober.
 
-***
-
-**Follow basic rules of hygiene: **
+**Follow basic rules of hygiene:**
 •	take a shower beforehand
 •	clean your teeth thoroughly and use mouthwash, you will kiss number of people
 •	clip your nails if you expect to stick your fingers to “places” :D
