@@ -84,6 +84,7 @@ https://www.hiv-testovani.cz/checkpoint-brno
 You need to fill an online form at home and save a code from the form. Then you come to the clinic in they opening hours and sit in front of the doctor's room. They call the patients in in order they came. There were 3 people in front of me so I waited 25min.
 When they call you in, you give them the form code, they open it, ask you some followup questions and take one vial of blood. Its anonymous and free, no id card or insurance card needed (which is good thing because I forgot my wallet 😁 ). After they take the blood, they will give you a condom as a present and you're off. The test contains tests for HIV, žloutenka and hepatitida. The doctor was very pleasant. The result are sent to a phone number entered in the form within 3 days.
 The form: https://www.hiv-pomoc.cz/dotaznik?a=n
+
 The code:
 
 ![image](https://github.com/user-attachments/assets/ca6a3058-1b8c-4a69-9cd7-36096cade55a)
