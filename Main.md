@@ -36,7 +36,7 @@ We will dedicate at least 6 hours of time, probably more.
 Everyone is required to have an HIV test done within 2 weeks of the event. If it's between 2 and 4 weeks old, I’d still accept it, but you’ll definitely get a little side-eye from me.
 There are clinics which do HIV tests for free. More info at the end of the page.
 
-Everyone must be supportive towards everyone else and don’t create conflicts. The goal is to have a safe environment to express ourself. If you feel someone is excluded, include them or at least ask. If someone is feeling down, ask whats wrong. And so on.
+Everyone must be supportive towards everyone else and don’t create conflicts. The goal is to have a safe environment to express ourself. If you feel someone is excluded, include them or at least ask. If someone is feeling down, ask whats wrong. And so on. It can be anonymous, all I need is for you to show me the sms message on your phone saying that all your tests are negative.
 
 Take spare clothes (at least one set is likely to get dirty), towels (we will need a lot) and any kind of toys or sexual equipment including lube. If you want to engage in genital penetration, bring condoms which suit you.
 
