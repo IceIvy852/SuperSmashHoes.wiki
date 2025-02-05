@@ -1,4 +1,4 @@
-[Moved here:](https://bitbucket.org/super-smash-hoes/workspace/snippets/KdGpMb)
+[Moved here](https://bitbucket.org/super-smash-hoes/workspace/snippets/KdGpMb)
 
 ignore the images below
 
